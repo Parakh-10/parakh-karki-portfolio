@@ -1,0 +1,482 @@
+{
+  "profile": {
+    "name": "Parakh Karki",
+    "role": "Creative Marketing & Social Media Executive",
+    "roleShort": "Creative Marketing & Social Media",
+    "avatar": "/profile/parakh.svg",
+    "bio": [
+      "I'm Parakh Karki, a creative marketing and social media executive based in Nepal. I help brands show up with intention — turning strategy into scroll-stopping visuals and campaigns that feel designed, not disposable.",
+      "My work sits at the intersection of social media management, creative strategy and graphic design. I plan the content, direct the look, and shape the story — from campaign concept to final publish.",
+      "I've managed social channels for FMCG and industry brands, and I build my process around analytics, audience insight and AI-assisted creative workflows — using data to make the next creative sharper than the last."
+    ],
+    "pillars": [
+      "Social Media Management",
+      "Creative Strategy",
+      "Visual Design"
+    ],
+    "aboutEyebrow": "About Parakh",
+    "aboutHeading1": "Creative marketing meets",
+    "aboutHeading2": "commercial execution.",
+    "servicesEyebrow": "What I do",
+    "skillsEyebrow": "Toolkit"
+  },
+  "hero": {
+    "eyebrowPrefix": "PARAKH KARKI — CREATIVE MARKETING & SOCIAL MEDIA",
+    "headline1": "Creating brands",
+    "headline2": "people remember.",
+    "subheadline": "Creative marketing, social media, and visual storytelling built to capture attention and strengthen brands.",
+    "primaryCta": "Explore My Work",
+    "secondaryCta": "Download Resume"
+  },
+  "philosophy": {
+    "lines": [
+      "Good marketing gets attention.",
+      "Great creative gives people",
+      "a reason to remember."
+    ],
+    "statement": "My work is built on a simple formula: strategy grounds the thinking, design makes it memorable, storytelling gives it emotion, and data keeps it honest."
+  },
+  "contact": {
+    "email": "hello@parakhkarki.com",
+    "linkedin": "https://www.linkedin.com/in/parakh-karki",
+    "instagram": "https://www.instagram.com/parakhkarki",
+    "whatsapp": "https://wa.me/9770000000000",
+    "location": "Nepal"
+  },
+  "settings": {
+    "resumeUrl": "/resume/Parakh-Karki-Resume.pdf",
+    "adminHint": "Admin panel — changes are saved to content.json"
+  },
+  "stats": [
+    { "value": "1.5+", "label": "Years of Experience", "numeric": true },
+    { "value": "3", "label": "Featured Brands", "numeric": true },
+    { "value": "Multi-platform", "label": "Social Media Management", "numeric": false },
+    { "value": "Creative + Strategy", "label": "Core Focus", "numeric": false }
+  ],
+  "brands": [
+    { "name": "NAWON", "descriptor": "Basil Seed Drinks" },
+    { "name": "3 SISTERS", "descriptor": "Malt Beverages" },
+    { "name": "SUPERCHEF", "descriptor": "Food Products" }
+  ],
+  "services": [
+    {
+      "title": "Social Media Management",
+      "description": "Content planning, publishing, community management and platform strategy."
+    },
+    {
+      "title": "Creative Strategy",
+      "description": "Campaign concepts, creative direction and brand storytelling."
+    },
+    {
+      "title": "Social Media Design",
+      "description": "Premium social creatives, advertisements and campaign visuals."
+    },
+    {
+      "title": "Product Advertising",
+      "description": "Commercial product visuals designed for digital campaigns."
+    },
+    {
+      "title": "Content Strategy",
+      "description": "Content calendars, campaign planning and audience-focused creative direction."
+    },
+    {
+      "title": "Performance & Analytics",
+      "description": "Monitoring content performance and using insights to improve campaigns."
+    }
+  ],
+  "skillGroups": [
+    {
+      "label": "Marketing",
+      "skills": [
+        "Social Media Strategy",
+        "Content Strategy",
+        "Campaign Planning",
+        "Brand Communication",
+        "Community Management",
+        "Competitor Research"
+      ]
+    },
+    {
+      "label": "Design",
+      "skills": [
+        "Adobe Photoshop",
+        "Canva",
+        "Visual Storytelling",
+        "Product Advertising",
+        "Social Media Creative Design"
+      ]
+    },
+    {
+      "label": "Analytics",
+      "skills": [
+        "Meta Business Suite",
+        "Audience Insights",
+        "Campaign Performance",
+        "KPI Tracking"
+      ]
+    }
+  ],
+  "aiNote": "I also use AI-assisted tools as a workflow accelerator — for research, iteration and speed — never as a substitute for creative thinking.",
+  "process": [
+    {
+      "index": "01",
+      "title": "Discover",
+      "description": "Understand the brand, audience and objective."
+    },
+    {
+      "index": "02",
+      "title": "Strategize",
+      "description": "Define positioning, message and creative direction."
+    },
+    {
+      "index": "03",
+      "title": "Create",
+      "description": "Develop visual concepts and campaign assets."
+    },
+    {
+      "index": "04",
+      "title": "Launch",
+      "description": "Publish and distribute across relevant platforms."
+    },
+    {
+      "index": "05",
+      "title": "Optimize",
+      "description": "Review performance and improve future content."
+    }
+  ],
+  "experience": [
+    {
+      "role": "Social Media Executive",
+      "company": "Equity Trade International",
+      "period": "January 2026 — Present",
+      "description": "Leading social media direction and creative output — content strategy, campaign execution and visual design across the brand portfolio."
+    },
+    {
+      "role": "Social Media Handler",
+      "company": "British Color Industries Pvt. Ltd.",
+      "period": "February 2024 — December 2025",
+      "description": "Managed social channels end-to-end: content planning, publishing, community management, design and performance tracking."
+    }
+  ],
+  "projects": [
+    {
+      "slug": "nawon",
+      "number": "01",
+      "brand": "NAWON",
+      "category": "Product Advertising / Social Media",
+      "year": "2025",
+      "role": "Creative Direction · Social Media Design · Product Advertising",
+      "tagline": "Basil seed drinks, presented like the product they deserve to be.",
+      "summary": "Product-first advertising and social creative for a basil seed drink range — ingredient storytelling across kiwi mint, blueberry and the signature basil seed blend.",
+      "overview": "NAWON needed its basil seed drinks to feel premium, refreshing and worth a second look on a crowded shelf. The creative direction centred on the product itself: cold, clean, ingredient-led visuals that let the drink do the talking.",
+      "challenge": "Basil seed drinks are still an emerging category for many consumers. The challenge was communicating what makes them different — texture, refreshment, natural ingredients — without drowning the product in lifestyle noise.",
+      "direction": "A restrained, product-focused system: deep tonal backgrounds, one hero ingredient per frame, consistent packaging placement and light that reads as cold. Every asset carries the same photographic language so the range feels like a family.",
+      "execution": "Designed a series of social-first creatives and product advertising visuals. Each variant — kiwi mint, blueberry, original — got its own colour temperature while sharing composition rules, type hierarchy and branding. Assets were built for feed, stories and campaign placements.",
+      "outcomes": [
+        "A consistent, premium visual identity for the full drink range",
+        "Ingredient-first storytelling that educates while it sells",
+        "A reusable creative system for future flavour launches"
+      ],
+      "deliverables": [
+        "Product advertising creatives",
+        "Social media visual direction",
+        "Flavour-specific campaign assets",
+        "Brand-consistent creative templates"
+      ],
+      "results": [
+        {
+          "label": "Focus",
+          "value": "Product-led",
+          "note": "Packaging and ingredients kept front and centre in every frame."
+        },
+        {
+          "label": "Range",
+          "value": "Multi-flavour",
+          "note": "Kiwi mint · blueberry · signature basil seed."
+        },
+        {
+          "label": "Direction",
+          "value": "Ingredient",
+          "note": "Refreshing, natural and premium — without losing clarity."
+        }
+      ],
+      "hero": {
+        "src": "/projects/nawon/hero.svg",
+        "alt": "NAWON basil seed drinks campaign hero",
+        "width": 900,
+        "height": 1125
+      },
+      "gallery": [
+        {
+          "src": "/projects/nawon/kiwi-mint.svg",
+          "alt": "NAWON kiwi mint basil seed drink",
+          "width": 720,
+          "height": 900
+        },
+        {
+          "src": "/projects/nawon/blueberry.svg",
+          "alt": "NAWON blueberry basil seed drink",
+          "width": 720,
+          "height": 900
+        },
+        {
+          "src": "/projects/nawon/basil-seed.svg",
+          "alt": "NAWON signature basil seed drink",
+          "width": 720,
+          "height": 900
+        },
+        {
+          "src": "/projects/nawon/social-1.svg",
+          "alt": "NAWON 1:1 social media creative",
+          "width": 720,
+          "height": 720
+        }
+      ],
+      "accent": "#8fbc94"
+    },
+    {
+      "slug": "three-sisters",
+      "number": "02",
+      "brand": "3 SISTERS",
+      "category": "Beverage Campaign / Social Media",
+      "year": "2025",
+      "role": "Creative Direction · Campaign Concept · Social-First Advertising",
+      "tagline": "“Work ends. Good times begin.”",
+      "summary": "A social-first beverage campaign for 3 SISTERS malt — lifestyle positioning, summer energy and the golden idea that good times belong after the clock out.",
+      "overview": "3 SISTERS is a malt beverage built for the moments after work. The campaign took that truth and made it the creative spine: sunset light, cold bottles, good company. Advertising that sells the feeling, not just the drink.",
+      "challenge": "Malt beverages compete in a crowded social space full of loud, noisy advertising. The campaign needed to feel premium and considered while still landing hard on a fast-scrolling feed.",
+      "direction": "Position 3 SISTERS as the reward at the end of the working day. Every visual leans into golden-hour warmth, condensation and the switch from desk to downtime. The tagline does the heavy lifting: Work ends. Good times begin.",
+      "execution": "Built a summer campaign system across social posts, product creatives and campaign graphics. Kept the product and label untouched and consistent in every frame while varying the moment — bar top, sunset, three glasses, one good conversation.",
+      "outcomes": [
+        "A memorable, ownable tagline for the brand",
+        "A warm lifestyle tone that stands out from typical beverage ads",
+        "Campaign assets built social-first for feed and stories"
+      ],
+      "deliverables": [
+        "Campaign concept and tagline",
+        "Summer lifestyle creatives",
+        "Social-first advertising assets",
+        "Product hero visuals"
+      ],
+      "results": [
+        {
+          "label": "Idea",
+          "value": "Ownable",
+          "note": "Work ends. Good times begin. — a line built for the brand."
+        },
+        {
+          "label": "Mood",
+          "value": "Golden hour",
+          "note": "Warm light, condensation and downtime energy throughout."
+        },
+        {
+          "label": "Format",
+          "value": "Social-first",
+          "note": "Designed for feed, stories and campaign placements."
+        }
+      ],
+      "hero": {
+        "src": "/projects/three-sisters/hero.svg",
+        "alt": "3 SISTERS malt beverage campaign hero",
+        "width": 900,
+        "height": 1125
+      },
+      "gallery": [
+        {
+          "src": "/projects/three-sisters/good-times.svg",
+          "alt": "3 SISTERS good times campaign creative",
+          "width": 720,
+          "height": 900
+        },
+        {
+          "src": "/projects/three-sisters/summer.svg",
+          "alt": "3 SISTERS summer campaign creative",
+          "width": 720,
+          "height": 900
+        },
+        {
+          "src": "/projects/three-sisters/three-pour.svg",
+          "alt": "3 SISTERS three pours creative",
+          "width": 720,
+          "height": 900
+        },
+        {
+          "src": "/projects/three-sisters/social-1.svg",
+          "alt": "3 SISTERS 1:1 social media creative",
+          "width": 720,
+          "height": 720
+        }
+      ],
+      "accent": "#e0a458"
+    },
+    {
+      "slug": "superchef",
+      "number": "03",
+      "brand": "SUPERCHEF",
+      "category": "Food Advertising / Product Marketing",
+      "year": "2025",
+      "role": "Creative Direction · Product Advertising · Promotional Design",
+      "tagline": "Food products that look as good as they taste.",
+      "summary": "Clear, appetite-forward advertising for food products — kidney beans, baked beans and campaign creatives built for retail and social communication.",
+      "overview": "SUPERCHEF products live in the everyday kitchen. The creative goal was simple and honest: communicate the product clearly, make it look genuinely appetising, and keep the message easy to read at a glance.",
+      "challenge": "Food advertising has to fight for appetite and attention at the same time. Messaging needs to be instant — what it is, why it's good — without turning into a wall of claims.",
+      "direction": "Product-first and clean. Hero shots of the product with bold, direct type. Warm tones that read as cooked and ready-to-serve, paired with short copy that states the benefit plainly.",
+      "execution": "Produced product creatives and promotional designs across the range. Kept packaging and branding consistent while using composition and light to make the contents the hero.",
+      "outcomes": [
+        "Clear, appetite-driven product communication",
+        "Consistent promotional system across the range",
+        "Assets that work in retail and social contexts"
+      ],
+      "deliverables": [
+        "Product hero creatives",
+        "Promotional campaign designs",
+        "Food advertising visuals",
+        "Range-consistent design templates"
+      ],
+      "results": [
+        {
+          "label": "Clarity",
+          "value": "Product-first",
+          "note": "Every frame communicates exactly what is inside the tin."
+        },
+        {
+          "label": "Appeal",
+          "value": "Appetite-led",
+          "note": "Warm, cooked-in, ready-to-serve visual language."
+        },
+        {
+          "label": "System",
+          "value": "Consistent",
+          "note": "One design language across the whole range."
+        }
+      ],
+      "hero": {
+        "src": "/projects/superchef/hero.svg",
+        "alt": "SUPERCHEF food products campaign hero",
+        "width": 900,
+        "height": 1125
+      },
+      "gallery": [
+        {
+          "src": "/projects/superchef/kidney-beans.svg",
+          "alt": "SUPERCHEF kidney beans product creative",
+          "width": 720,
+          "height": 900
+        },
+        {
+          "src": "/projects/superchef/baked-beans.svg",
+          "alt": "SUPERCHEF baked beans product creative",
+          "width": 720,
+          "height": 900
+        },
+        {
+          "src": "/projects/superchef/promo.svg",
+          "alt": "SUPERCHEF promotional campaign creative",
+          "width": 720,
+          "height": 900
+        },
+        {
+          "src": "/projects/superchef/social-1.svg",
+          "alt": "SUPERCHEF 1:1 social media creative",
+          "width": 720,
+          "height": 720
+        }
+      ],
+      "accent": "#ff6f5e"
+    }
+  ],
+  "galleryCategories": [
+    "All",
+    "Social Media",
+    "Product Advertising",
+    "Beverage",
+    "Food",
+    "Campaigns"
+  ],
+  "galleryItems": [
+    {
+      "src": "/projects/nawon/hero.svg",
+      "alt": "NAWON basil seed drink hero creative",
+      "width": 900,
+      "height": 1125,
+      "categories": ["Product Advertising", "Beverage"]
+    },
+    {
+      "src": "/projects/three-sisters/good-times.svg",
+      "alt": "3 SISTERS good times campaign creative",
+      "width": 720,
+      "height": 900,
+      "categories": ["Campaigns", "Beverage"]
+    },
+    {
+      "src": "/projects/superchef/kidney-beans.svg",
+      "alt": "SUPERCHEF kidney beans product creative",
+      "width": 720,
+      "height": 900,
+      "categories": ["Food", "Product Advertising"]
+    },
+    {
+      "src": "/projects/nawon/social-1.svg",
+      "alt": "NAWON square social media creative",
+      "width": 720,
+      "height": 720,
+      "categories": ["Social Media", "Beverage"]
+    },
+    {
+      "src": "/projects/three-sisters/summer.svg",
+      "alt": "3 SISTERS summer campaign visual",
+      "width": 720,
+      "height": 900,
+      "categories": ["Campaigns", "Beverage"]
+    },
+    {
+      "src": "/projects/superchef/baked-beans.svg",
+      "alt": "SUPERCHEF baked beans product creative",
+      "width": 720,
+      "height": 900,
+      "categories": ["Food", "Product Advertising"]
+    },
+    {
+      "src": "/projects/nawon/blueberry.svg",
+      "alt": "NAWON blueberry basil seed drink",
+      "width": 720,
+      "height": 900,
+      "categories": ["Beverage", "Product Advertising"]
+    },
+    {
+      "src": "/projects/three-sisters/social-1.svg",
+      "alt": "3 SISTERS square social media creative",
+      "width": 720,
+      "height": 720,
+      "categories": ["Social Media", "Beverage"]
+    },
+    {
+      "src": "/projects/superchef/promo.svg",
+      "alt": "SUPERCHEF promotional campaign creative",
+      "width": 720,
+      "height": 900,
+      "categories": ["Campaigns", "Food"]
+    },
+    {
+      "src": "/projects/nawon/kiwi-mint.svg",
+      "alt": "NAWON kiwi mint basil seed drink",
+      "width": 720,
+      "height": 900,
+      "categories": ["Beverage", "Product Advertising"]
+    },
+    {
+      "src": "/projects/three-sisters/three-pour.svg",
+      "alt": "3 SISTERS three pours campaign creative",
+      "width": 720,
+      "height": 900,
+      "categories": ["Campaigns", "Beverage"]
+    },
+    {
+      "src": "/projects/superchef/social-1.svg",
+      "alt": "SUPERCHEF square social media creative",
+      "width": 720,
+      "height": 720,
+      "categories": ["Social Media", "Food"]
+    }
+  ]
+}

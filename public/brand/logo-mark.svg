@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+  <rect width="160" height="160" rx="28" fill="#050505"/>
+  <rect x="1.5" y="1.5" width="157" height="157" rx="26.5" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="3"/>
+  <text x="80" y="102" font-family="Inter, system-ui, sans-serif" font-size="66" font-weight="700" letter-spacing="-4" fill="#F5F5F5" text-anchor="middle">PK</text>
+  <rect x="80" y="112" width="34" height="4" fill="#E53935"/>
+</svg>

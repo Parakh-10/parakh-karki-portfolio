@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="720" viewBox="0 0 720 720"><defs><linearGradient id="s1" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#203a29" stop-opacity="1"/><stop offset="100%" stop-color="#0c1310" stop-opacity="1"/></linearGradient></defs><rect width="720" height="720" rx="16" fill="url(#s1)"/>
+     <rect x="1" y="1" width="718" height="718" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+     
+     <circle cx="650" cy="70" r="34" fill="none" stroke="#8fbc94" stroke-opacity="0.6" stroke-width="1.4"/>
+     <circle cx="650" cy="70" r="56" fill="none" stroke="#8fbc94" stroke-opacity="0.25" stroke-width="1"/>
+     <text font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#8fbc94" letter-spacing="3" x="40" y="78">SOCIAL — 1:1</text>
+     <text x="40" y="658" font-family="Inter, system-ui, sans-serif" font-size="619" font-weight="800" letter-spacing="-4" fill="#FFFFFF" opacity="0.96">NAWON</text>
+     <text x="40" y="692" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="500" letter-spacing="1" fill="#FFFFFF" opacity="0.6">Basil seed refreshment</text>
+     <rect x="40" y="624" width="46" height="5" fill="#8fbc94"/></svg>

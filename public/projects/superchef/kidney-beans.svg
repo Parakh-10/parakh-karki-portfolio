@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900"><defs><linearGradient id="kb" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#3f1f12" stop-opacity="1"/><stop offset="100%" stop-color="#120805" stop-opacity="1"/></linearGradient></defs><rect width="720" height="900" rx="16" fill="url(#kb)"/>
+     <rect x="1" y="1" width="718" height="898" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+     
+     <circle cx="650" cy="70" r="34" fill="none" stroke="#e8875a" stroke-opacity="0.6" stroke-width="1.4"/>
+     <circle cx="650" cy="70" r="56" fill="none" stroke="#e8875a" stroke-opacity="0.25" stroke-width="1"/>
+     <text font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="600" fill="#e8875a" letter-spacing="3" x="40" y="78">KIDNEY BEANS</text>
+     <text x="40" y="838" font-family="Inter, system-ui, sans-serif" font-size="619" font-weight="800" letter-spacing="-4" fill="#FFFFFF" opacity="0.96">SUPERCHEF</text>
+     <text x="40" y="872" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="500" letter-spacing="1" fill="#FFFFFF" opacity="0.6">Slow-cooked · Ready to serve</text>
+     <rect x="40" y="804" width="46" height="5" fill="#e8875a"/></svg>
