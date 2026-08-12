@@ -111,7 +111,7 @@ export function ExperienceEditor({ content, patch }: { content: SiteContent; pat
           { key: "period", label: "Period", placeholder: "e.g. January 2026 — Present" },
           { key: "description", label: "Description", type: "textarea", rows: 3 },
         ]}
-        onChange={(v) => patch("experience", v as SiteContent["experience"])}
+        onChange={(v) => patch("experience", v as unknown as SiteContent["experience"])}
         createEmpty={() => ({ role: "", company: "", period: "", description: "" })}
         addLabel="Add experience"
         titleOf={(e) => [`${(e.role as string) || "New role"}`, (e.company as string) || ""].filter(Boolean).join(" · ")}
@@ -132,7 +132,7 @@ export function ServicesEditor({ content, patch }: { content: SiteContent; patch
           { key: "title", label: "Service", placeholder: "e.g. Social Media Management" },
           { key: "description", label: "Description", type: "textarea", rows: 2 },
         ]}
-        onChange={(v) => patch("services", v as SiteContent["services"])}
+        onChange={(v) => patch("services", v as unknown as SiteContent["services"])}
         createEmpty={() => ({ title: "", description: "" })}
         addLabel="Add service"
         titleOf={(s) => (s.title as string) || "Service"}
@@ -232,7 +232,7 @@ export function BrandsStatsProcessEditor({ content, patch }: { content: SiteCont
             { key: "name", label: "Brand", placeholder: "e.g. NAWON" },
             { key: "descriptor", label: "Descriptor", placeholder: "e.g. Basil Seed Drinks" },
           ]}
-          onChange={(v) => patch("brands", v as SiteContent["brands"])}
+          onChange={(v) => patch("brands", v as unknown as SiteContent["brands"])}
           createEmpty={() => ({ name: "", descriptor: "" })}
           addLabel="Add brand"
           titleOf={(b) => (b.name as string) || "Brand"}
@@ -247,7 +247,7 @@ export function BrandsStatsProcessEditor({ content, patch }: { content: SiteCont
             { key: "title", label: "Title", placeholder: "e.g. Discover" },
             { key: "description", label: "Description", type: "textarea", rows: 2 },
           ]}
-          onChange={(v) => patch("process", v as SiteContent["process"])}
+          onChange={(v) => patch("process", v as unknown as SiteContent["process"])}
           createEmpty={() => ({ index: String(content.process.length + 1).padStart(2, "0"), title: "", description: "" })}
           addLabel="Add step"
           titleOf={(p) => (p.title as string) || "Step"}
@@ -309,11 +309,10 @@ export function GalleryEditor({ content, patch }: { content: SiteContent; patch:
                               : [...item.categories, cat];
                             patch("galleryItems", content.galleryItems.map((it, idx) => (idx === i ? { ...it, categories: nextCats } : it)));
                           }}
-                          className={`rounded-full border px-3 py-1 text-[13px] transition-colors ${
-                            item.categories.includes(cat)
-                              ? "border-[#e53935] bg-[#e53935]/15 text-[#ff8a80]"
-                              : "border-zinc-700 text-zinc-400 hover:border-zinc-500"
-                          }`}
+                          className={`rounded-full border px-3 py-1 text-[13px] transition-colors ${item.categories.includes(cat)
+                            ? "border-[#e53935] bg-[#e53935]/15 text-[#ff8a80]"
+                            : "border-zinc-700 text-zinc-400 hover:border-zinc-500"
+                            }`}
                         >
                           {cat}
                         </button>
