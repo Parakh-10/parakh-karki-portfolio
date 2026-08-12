@@ -186,7 +186,13 @@ export function AdminApp() {
       <header className="sticky top-0 z-20 border-b border-zinc-800 bg-[#0a0a0a]/90 backdrop-blur">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3">
           <div className="flex items-center gap-3">
-            <span className="grid h-8 w-8 place-items-center rounded-lg bg-[#e53935]/15 text-xs font-extrabold text-[#ff8a80]">PK</span>
+            <span className="grid h-8 w-8 place-items-center rounded-lg bg-[#e53935]/15">
+              <img
+                src="/logo.png"
+                alt="Logo"
+                className="h-6 w-6 object-contain"
+              />
+            </span>
             <div>
               <p className="text-sm font-bold text-zinc-100">Portfolio Admin</p>
               <p className="text-[11px] text-zinc-500">Content editor — saves to content.json</p>
