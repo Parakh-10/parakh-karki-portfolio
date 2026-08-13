@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { Moon, Sun, Download } from "lucide-react";
+import { Download, Moon, Sun } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 import { Logo } from "@/components/brand/Logo";
 import { useTheme } from "@/components/theme/ThemeProvider";
@@ -13,11 +13,21 @@ const EASE = [0.76, 0, 0.24, 1] as const;
 
 function ThemeToggle() {
   const { theme, toggle } = useTheme();
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   return (
     <button
       type="button"
       onClick={toggle}
-      aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} mode`}
+      aria-label={
+        mounted
+          ? `Switch to ${theme === "dark" ? "light" : "dark"} mode`
+          : "Toggle theme"
+      }
       className="grid h-10 w-10 place-items-center rounded-full border border-[var(--line)] bg-[var(--card)] text-[var(--fg)] transition-colors duration-300 hover:border-[var(--accent)] hover:text-[var(--accent)]"
     >
       <AnimatePresence mode="wait" initial={false}>
@@ -29,7 +39,11 @@ function ThemeToggle() {
           transition={{ duration: 0.25 }}
           className="grid place-items-center"
         >
-          {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+          {mounted
+            ? theme === "dark"
+              ? <Sun className="h-4 w-4" />
+              : <Moon className="h-4 w-4" />
+            : null}
         </motion.span>
       </AnimatePresence>
     </button>

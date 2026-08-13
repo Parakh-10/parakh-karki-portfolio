@@ -24,7 +24,11 @@ export interface Project {
   execution: string;
   outcomes: string[];
   deliverables: string[];
-  results: { label: string; value: string; note?: string }[];
+  results: {
+    label: string;
+    value: string;
+    note?: string;
+  }[];
   hero: ImageAsset;
   gallery: ImageAsset[];
   accent: string;
@@ -56,6 +60,20 @@ export interface Stat {
   value: string;
   label: string;
   numeric?: boolean;
+}
+
+export interface InsightMetric {
+  label: string;
+  value: string;
+  note?: string;
+  primary?: boolean;
+}
+
+export interface InsightsSection {
+  title: string;
+  insight: string;
+  image?: ImageAsset;
+  metrics: InsightMetric[];
 }
 
 export interface ProcessStep {
@@ -113,20 +131,40 @@ export interface SettingsContent {
   adminHint: string;
 }
 
+/* ------------------------------------------------------------------ */
+/* Site Content                                                        */
+/* ------------------------------------------------------------------ */
+
 export interface SiteContent {
   profile: ProfileContent;
   hero: HeroContent;
   philosophy: PhilosophyContent;
   contact: ContactInfo;
   settings: SettingsContent;
+
   stats: Stat[];
+
   brands: BrandLockup[];
+
   services: Service[];
+
   skillGroups: SkillGroup[];
+
   aiNote: string;
+
   process: ProcessStep[];
+
+  /* Multiple insight sections are supported */
+  metaAdsInsights: InsightsSection[];
+
+  /* Multiple performance insight sections are supported */
+  performanceInsights: InsightsSection[];
+
   experience: ExperienceItem[];
+
   projects: Project[];
+
   galleryCategories: string[];
+
   galleryItems: GalleryItem[];
 }

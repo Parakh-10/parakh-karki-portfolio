@@ -3,22 +3,22 @@
     "name": "Parakh Karki",
     "role": "Creative Marketing & Social Media Executive",
     "roleShort": "Creative Marketing & Social Media",
-    "avatar": "/admin-uploads/1786522864083-e5519047.jpg",
+    "avatar": "/admin-uploads/1786601890299-c0acc177.jpeg",
     "bio": [
-      "I'm Parakh Karki, a creative marketing and social media executive based in Nepal. I help brands show up with intention — turning strategy into scroll-stopping visuals and campaigns that feel designed, not disposable.",
-      "My work sits at the intersection of social media management, creative strategy and graphic design. I plan the content, direct the look, and shape the story — from campaign concept to final publish.",
-      "I've managed social channels for FMCG and industry brands, and I build my process around analytics, audience insight and AI-assisted creative workflows — using data to make the next creative sharper than the last."
+      "I'm Parakh Karki, a creative marketing and social media professional focused on building digital presence through strategy, creativity, and purposeful communication.",
+      "My work sits at the intersection of social media management, creative strategy, visual design, and digital marketing. I plan the content, shape the creative direction, manage campaigns, and turn brand objectives into work designed to capture attention and create meaningful audience connection.",
+      "I've worked across FMCG and industry brands, managing social platforms, campaigns, creative production, Meta Ads, SEO, and website content. I combine creative thinking with performance data and AI-assisted workflows to continuously improve how brands communicate, connect, and grow online."
     ],
     "pillars": [
       "Social Media Management",
       "Creative Strategy",
       "Visual Design",
-      "SEO",
-      ""
+      "Performance Marketing",
+      "Digital Marketing"
     ],
     "aboutEyebrow": "About Parakh",
-    "aboutHeading1": "Creative marketing meets",
-    "aboutHeading2": "commercial execution.",
+    "aboutHeading1": "commercial execution.",
+    "aboutHeading2": "Creative marketing meets",
     "servicesEyebrow": "What I do",
     "skillsEyebrow": "Toolkit"
   },
@@ -26,21 +26,21 @@
     "eyebrowPrefix": "PARAKH KARKI — CREATIVE MARKETING & SOCIAL MEDIA",
     "headline1": "Creating brands",
     "headline2": "people remember.",
-    "subheadline": "I combine creative thinking, social media, and performance-driven marketing to turn brand objectives into work people notice and remember.",
-    "primaryCta": "View My Work",
+    "subheadline": "I combine creative thinking, social media, and performance-driven marketing to turn brand objectives into digital work people notice, engage with, and remember.",
+    "primaryCta": "Explore My Work",
     "secondaryCta": "Download Resume"
   },
   "philosophy": {
     "lines": [
-      "Strategy gives creativity direction.",
-      "Creativity earns attention",
-      "Data turns attention into growth.",
-      ""
+      "Strategy gives creativity direction",
+      "Creativity earns attention.",
+      "Data turns attention into growth",
+      "Every idea should move the brand forward."
     ],
-    "statement": "I combine strategic thinking, creative execution, and performance data to build digital experiences that do more than fill a content calendar. Every idea has a purpose — to strengthen the brand, create audience connection, and contribute to measurable growth."
+    "statement": "Good creative is more than something that looks good on a feed. It needs a reason to exist. I approach every project by connecting strategic thinking with creative execution — understanding the audience, defining the objective, creating the visual language, and using performance data to make the next decision smarter."
   },
   "contact": {
-    "email": "Parakhkarki@gmail.com",
+    "email": "parakhkarki@gmail.com",
     "linkedin": "https://www.linkedin.com/in/parakh-karki-480745364/",
     "instagram": "https://www.instagram.com/aayusshh_x19a/",
     "whatsapp": "https://wa.me/977-9766545317",
@@ -58,38 +58,43 @@
     },
     {
       "value": "6+",
-      "label": "Brands Managed",
-      "numeric": true
-    },
-    {
-      "value": "3+",
-      "label": "Digital Platforms",
+      "label": "Brands & Accounts Managed",
       "numeric": false
     },
     {
-      "value": "800.79K+",
+      "value": "800K+",
       "label": "Audience Reach",
       "numeric": false
     },
     {
-      "value": "11.9K+",
-      "label": "Website Visits",
-      "numeric": false
-    },
-    {
-      "value": "9.8k",
-      "label": "Content Interactions",
-      "numeric": false
-    },
-    {
       "value": "262K+",
-      "label": "Campaign Reach",
+      "label": "Paid Campaign Reach",
+      "numeric": false
+    },
+    {
+      "value": "11.9K+",
+      "label": "Profile Visits",
+      "numeric": false
+    },
+    {
+      "value": "1K+",
+      "label": "New Followers",
+      "numeric": false
+    },
+    {
+      "value": "8.3K+",
+      "label": "Website Visits Generated",
+      "numeric": false
+    },
+    {
+      "value": "6.9K+",
+      "label": "Link Clicks Driven",
       "numeric": false
     }
   ],
   "brands": [
     {
-      "name": "Nawon ",
+      "name": "NAWON",
       "descriptor": "Basil Seed Drinks"
     },
     {
@@ -99,92 +104,105 @@
     {
       "name": "SUPERCHEF",
       "descriptor": "Food Products"
+    },
+    {
+      "name": "BRITISH COLOR",
+      "descriptor": "Color Manufacture"
     }
   ],
   "services": [
     {
       "title": "Social Media Management",
-      "description": "End-to-end social media management covering content planning, publishing, community engagement, platform strategy, and day-to-day brand operations."
+      "description": "End-to-end management of brand social channels — from content calendars and publishing to community management, platform optimization, and day-to-day execution. I keep every channel consistent, active, and aligned with the brand’s broader marketing objectives."
     },
     {
       "title": "Creative Strategy",
-      "description": "Data-informed content strategies built around audience behavior, brand positioning, campaigns, trends, and measurable growth objectives."
+      "description": "I turn business objectives into creative directions that people can understand, notice, and remember. From campaign concepts and messaging to visual direction, I build ideas around the audience, brand positioning, and the outcome the campaign needs to achieve."
     },
     {
       "title": "Social Media Design",
-      "description": "High-quality social creatives, campaign visuals, product content, and platform-ready designs developed with strong visual hierarchy and brand consistency"
+      "description": "Scroll-stopping social creatives designed around strong visual hierarchy, brand consistency, and platform behaviour. I create product visuals, promotional graphics, campaign assets, and branded content using tools such as Adobe Photoshop and Canva."
     },
     {
-      "title": "Campaign & Creative Direction",
-      "description": "Concept development and creative direction for product launches, seasonal campaigns, promotional campaigns, and brand storytelling."
+      "title": "Product Advertising",
+      "description": "I turn products into visual stories that communicate their value at a glance. From product-focused compositions and advertising concepts to campaign-ready creatives, I combine art direction, messaging, and visual storytelling to make products more distinctive and desirable."
     },
     {
-      "title": "Performance Marketing",
-      "description": "Meta advertising campaigns focused on reach, engagement, profile growth, audience targeting, and efficient performance optimization."
+      "title": "Content Strategy",
+      "description": "Content built with a purpose — not simply to fill a calendar. I develop content pillars, themes, campaigns, publishing plans, and platform-specific ideas based on audience behaviour, brand objectives, trends, and performance insights."
     },
     {
-      "title": "Digital & Brand Growth",
-      "description": "A broader digital approach combining SEO, website CMS management, competitor research, analytics, and continuous optimization to strengthen online presence."
+      "title": "Performance & Analytics",
+      "description": "I use performance data to understand what is working, what is being overlooked, and where creative opportunities exist. From Meta Ads and audience insights to reach, engagement, profile visits, website traffic, and campaign performance, I use data to continuously improve the next move."
     }
   ],
   "skillGroups": [
     {
-      "label": "Marketing",
+      "label": "Marketing & Strategy",
       "skills": [
         "Social Media Strategy",
         "Content Strategy",
         "Campaign Planning",
         "Brand Communication",
-        "Community Management",
-        "Competitor Research"
+        "Competitor & Market Research",
+        "Audience Research",
+        "Digital Marketing",
+        "Community Management"
       ]
     },
     {
-      "label": "Design",
+      "label": "Creative & Design",
       "skills": [
         "Adobe Photoshop",
         "Canva",
         "Visual Storytelling",
         "Product Advertising",
-        "Social Media Creative Design"
+        "Social Media Design",
+        "Creative Direction",
+        "Campaign Creative",
+        "Campaign Creative Content Production"
       ]
     },
     {
-      "label": "Analytics",
+      "label": "Analytics & Digital",
       "skills": [
         "Meta Business Suite",
         "Audience Insights",
+        "Meta Ads Manager",
+        "KPI Tracking",
         "Campaign Performance",
-        "KPI Tracking"
+        "SEO",
+        "Website CMS Management",
+        "Performance Reporting"
       ]
     }
   ],
-  "aiNote": "I use AI-assisted tools to accelerate research, ideation, production, and iteration — combining emerging technology with human-led strategy, creative direction, and design judgment.",
+  "aiNote": "I use AI as a creative accelerator — for research, ideation, content development, visual exploration, and workflow optimization. The technology speeds up the process, while strategy, creative direction, brand judgment, and final execution remain human-led.",
   "process": [
     {
       "index": "01",
-      "title": "Discover",
-      "description": "Understand the brand, audience and objective."
+      "title": "Understand",
+      "description": "I begin by understanding the brand, its audience, market position, competitors, products, and business objectives. This foundation helps identify the right opportunities, audience needs, and communication angles before any creative work begins."
     },
     {
       "index": "02",
       "title": "Strategize",
-      "description": "Build a data-informed content strategy around brand goals, audience behavior, campaigns, and growth opportunities."
+      "description": "I translate research and business objectives into a focused social media and content strategy. This includes defining content pillars, campaign directions, messaging, platform priorities, audience approaches, and a clear roadmap for consistent brand communication."
     },
     {
       "index": "03",
       "title": "Create",
-      "description": "Turn strategy into high-quality content, from social creatives and product visuals to campaign concepts and digital experiences."
+      "description": "I develop purposeful content and visual communication designed to capture attention while maintaining a strong and recognizable brand identity. From social creatives and product campaigns to copy and promotional concepts, every element is created with the audience and objective in mind."
     },
     {
       "index": "04",
-      "title": "Execute",
-      "description": "Publish, manage, and optimize campaigns across social platforms while maintaining consistent brand communication."
+      "title": "Launch",
+      "description": "I bring the strategy to life through structured content publishing, campaign execution, community engagement, and paid media activation. Each campaign is delivered with attention to timing, platform requirements, consistency, and the overall customer experience."
     },
     {
       "index": "05",
-      "title": "Analyze & Optimize",
-      "description": "Measure performance, identify what works, and continuously refine content and campaigns using real audience and platform data."
+      "title": "Optimize",
+      "description": "I monitor content and campaign performance to understand what resonates with the audience and where opportunities exist. Using reach, engagement, profile activity, traffic, and advertising performance, I continuously refine the creative and strategic approach to improve future results."
     }
   ],
   "experience": [
@@ -192,141 +210,172 @@
       "role": "Social Media Executive",
       "company": "Equity Trade International",
       "period": "January 2026 — Present",
-      "description": "Social Media & Digital Marketing\n\nManaged the end-to-end digital presence of a growing FMCG portfolio, including Nawon Basil Seed Drink, 3 Sisters Drink Nepal, and Superchef, across Facebook, Instagram, websites, and other digital channels. Developed and executed content strategies, monthly content calendars, social creatives, product photography, promotional campaigns, community management, and Meta advertising while maintaining consistency across multiple brand identities.\n\nOver a six-month period, the managed portfolio generated 178.7K+ reach, 84.3K+ views, 3.9K+ content interactions, 1,087+ new followers, 8.3K+ website visits, and 6.9K+ link clicks. Planned and optimized Meta campaigns that generated **262K+ reach and 8,953 profile visits at an average cost of $0.004 per result. Alongside social media management, handled SEO performance, website CMS/admin updates, competitor and market research, and cross-functional coordination with marketing, design, and sales teams** to strengthen digital visibility, audience engagement, and brand growth."
+      "description": "I lead the social media and digital marketing efforts for a growing portfolio of FMCG brands, including Nawon Basil Seed Drink, 3 Sisters Drink Nepal, and SuperChef. My role spans strategy, content planning, creative direction, campaign execution, community engagement, and performance analysis — turning brand objectives into consistent digital communication. Within six months, the managed social portfolio generated 800.79K+ reach, 9.8K+ content interactions, 11.9K+ profile visits, and 1,087+ new followers. I also plan and optimize Meta Ads campaigns, generating 262K+ campaign reach while using performance data to refine creative and targeting decisions. Beyond social media, my responsibilities have expanded across 6+ FMCG brands to include SEO, website CMS and content management, product photography, and digital performance tracking, contributing to 8.3K+ website visits and 6.9K+ link clicks."
     },
     {
       "role": "Social Media Handler",
       "company": "British Color Industries Pvt. Ltd.",
       "period": "February 2024 — December 2025",
-      "description": "Social Media and post design\n\nOwned day-to-day social media operations and digital content execution, translating brand objectives into consistent, audience-focused communication across social platforms. Managed end-to-end publishing workflows, from content planning and creative coordination to final publication, ensuring a consistent brand presence and high-quality execution.\n\nContributed to digital campaigns and promotional initiatives from concept to execution, developing content designed to strengthen brand visibility, audience engagement, and campaign performance. Monitored key social media metrics and prepared performance reports to identify content trends, evaluate campaign effectiveness, and support data-driven marketing decisions.\n\nManaged ongoing community engagement and customer interactions, maintaining an active brand presence while responding to audience needs and opportunities in real time. Combined creative execution with performance analysis to continuously improve content quality, audience connection, and overall digital presence.\n"
+      "description": "I managed day-to-day social media operations and digital content execution, helping maintain a consistent and engaging brand presence across digital platforms. My work covered content planning, creative development, publishing, promotional campaigns, and community management — taking content from concept through execution while keeping brand communication consistent. I created and optimized audience-focused content to strengthen visibility and engagement, while regularly monitoring reach, performance, and audience behaviour to identify opportunities for improvement. I also managed ongoing customer interactions and community communication, building a responsive digital presence and maintaining meaningful connections with the audience."
     }
   ],
   "projects": [
     {
       "slug": "nawon",
       "number": "01",
-      "brand": "Nawon Basil Beverages",
+      "brand": "NAWON Beverage Drink",
       "category": "Product Advertising / Social Media",
       "year": "2025",
-      "role": "Creative Direction · Social Media Design · page handling",
-      "tagline": "Basil seed drinks, presented like the product they deserve to be.",
-      "summary": "Product-first advertising and social creative for a basil seed drink range — ingredient storytelling across kiwi mint, blueberry and the signature basil seed blend.",
-      "overview": "Nawon needed its basil seed drinks to feel premium, refreshing and worth a second look on a crowded shelf. The creative direction centred on the product itself: cold, clean, ingredient-led visuals that let the drink do the talking.",
-      "challenge": "Basil seed drinks are still an emerging category for many consumers. The challenge was communicating what makes them different — texture, refreshment, natural ingredients — without drowning the product in lifestyle noise.",
-      "direction": "A restrained, product-focused system: deep tonal backgrounds, one hero ingredient per frame, consistent packaging placement and light that reads as cold. Every asset carries the same photographic language so the range feels like a family.",
-      "execution": "Designed a series of social-first creatives and product advertising visuals. Each variant — kiwi mint, blueberry, original — got its own colour temperature while sharing composition rules, type hierarchy and branding. Assets were built for feed, stories and campaign placements.",
+      "role": "Creative Direction · Social Media Management · Product Advertising · Visual Design",
+      "tagline": "Making a growing beverage category impossible to scroll past.",
+      "summary": "Product-led social media and advertising creative designed to make NAWON’s basil seed drinks feel refreshing, distinctive, and visually memorable.",
+      "overview": "NAWON operates in a growing beverage category where the product itself needs to communicate quickly. I developed a product-first creative approach that combined visual storytelling, flavour communication, social media strategy, and consistent brand presentation across digital platforms.",
+      "challenge": "Basil seed drinks can require more visual explanation than conventional beverages. The challenge was to communicate refreshment, flavour, texture, and product appeal within seconds while keeping the brand visually distinctive in a crowded social feed.",
+      "direction": "The creative direction focused on making the product the hero. Clean compositions, ingredient-led visuals, strong colour relationships, controlled lighting, and consistent product placement created a recognisable visual language across different flavours and campaigns.",
+      "execution": "Developed social-first creatives, product advertising, flavour-focused visuals, promotional assets, and campaign content for digital platforms. I combined graphic design, product photography, creative direction, content planning, and performance insights to continuously refine the visual approach.",
       "outcomes": [
-        "A consistent, premium visual identity for the full drink range",
-        "Ingredient-first storytelling that educates while it sells",
-        "A reusable creative system for future flavour launches"
+        "Established a consistent visual language across the NAWON beverage range.",
+        "Made product, flavour, and ingredient communication more visually engaging for social audiences.",
+        "Created a reusable creative system that could adapt across campaigns, formats, and future product communication."
       ],
       "deliverables": [
-        "Product advertising creatives",
-        "Social media visual direction",
-        "Flavour-specific campaign assets",
-        "Brand-consistent creative templates"
+        "Social Media Creative Direction",
+        "Product Advertising",
+        "Product Photography & Visual Direction",
+        "Flavour Campaign Creatives",
+        "Social Media Content Design"
       ],
       "results": [
         {
-          "label": "Strategy",
-          "value": "Product-led",
-          "note": "Built social content around product visibility, flavor communication, lifestyle positioning, and consistent brand presence."
-        },
-        {
-          "label": "Creative",
-          "value": "Visual-first",
-          "note": "Developed product-focused social creatives designed to make the drink visually distinctive and strengthen recall across digital platforms."
-        },
-        {
           "label": "Focus",
-          "value": "Brand Growth",
-          "note": "Combined consistent content publishing, audience engagement, and performance tracking to strengthen Nawon’s digital presence."
+          "value": "Product-led",
+          "note": "Built the creative system around product visibility, flavour communication, refreshment, and brand recognition."
+        },
+        {
+          "label": "Range",
+          "value": "Multi-flavour",
+          "note": "Created a flexible visual approach that maintained consistency while giving individual flavours their own visual character."
+        },
+        {
+          "label": "Direction",
+          "value": "Visual-first",
+          "note": "Combined product photography, graphic design, ingredient storytelling, and social-first composition to strengthen digital presentation."
         }
       ],
       "hero": {
-        "src": "/admin-uploads/1786526846102-7f8d84a6.jpeg",
+        "src": "/admin-uploads/1786598642914-4f89196d.jpeg",
         "alt": "NAWON basil seed drinks campaign hero",
         "width": 1080,
         "height": 1332
       },
       "gallery": [
         {
-          "src": "/admin-uploads/1786527593441-6ed1b280.jpg",
+          "src": "/admin-uploads/1786598660744-643bbd0d.png",
+          "alt": "NAWON kiwi mint basil seed drink",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "src": "/admin-uploads/1786598668031-3f19a3ab.jpg",
           "alt": "NAWON blueberry basil seed drink",
           "width": 1254,
           "height": 1254
         },
         {
-          "src": "/admin-uploads/1786527604172-3f425b0e.webp",
+          "src": "/admin-uploads/1786598683136-0234f79c.jpg",
           "alt": "NAWON signature basil seed drink",
-          "width": 1079,
-          "height": 7936
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "src": "/admin-uploads/1786598688615-65d5571c.jpg",
+          "alt": "NAWON 1:1 social media creative",
+          "width": 1024,
+          "height": 1024
         }
       ],
-      "accent": "#8fbc94"
+      "accent": "#ec0936"
     },
     {
       "slug": "three-sisters",
       "number": "02",
-      "brand": "3 SISTERS",
+      "brand": "3 SISTERS Malt Beverages",
       "category": "Beverage Campaign / Social Media",
       "year": "2025",
-      "role": "Creative Direction · Campaign Concept · Social-First Advertising",
-      "tagline": "“Work ends. Good times begin.”",
-      "summary": "A social-first beverage campaign for 3 SISTERS malt — lifestyle positioning, summer energy and the golden idea that good times belong after the clock out.",
-      "overview": "3 SISTERS is a malt beverage built for the moments after work. The campaign took that truth and made it the creative spine: sunset light, cold bottles, good company. Advertising that sells the feeling, not just the drink.",
-      "challenge": "Malt beverages compete in a crowded social space full of loud, noisy advertising. The campaign needed to feel premium and considered while still landing hard on a fast-scrolling feed.",
-      "direction": "Position 3 SISTERS as the reward at the end of the working day. Every visual leans into golden-hour warmth, condensation and the switch from desk to downtime. The tagline does the heavy lifting: Work ends. Good times begin.",
-      "execution": "Built a summer campaign system across social posts, product creatives and campaign graphics. Kept the product and label untouched and consistent in every frame while varying the moment — bar top, sunset, three glasses, one good conversation.",
+      "role": "Creative Direction · Campaign Concept · Social Media Management · Advertising Design",
+      "tagline": "Work ends. Good times begin.",
+      "summary": "A social-first beverage campaign built around the transition from work to downtime, positioning 3 SISTERS as part of the moments worth looking forward to.",
+      "overview": "The idea was simple: the working day eventually ends, and that's when the good part begins. I translated that insight into a social-first campaign built around warm light, cold bottles, good company, and the feeling of switching off after work.",
+      "challenge": "Beverage advertising is crowded with similar lifestyle imagery and product-led promotions. The challenge was to create something that felt premium and contemporary while giving 3 SISTERS a clear emotional territory that could work across social content.",
+      "direction": "The campaign centred on the contrast between the working day and the moments that follow it. Warm golden-hour lighting, relaxed environments, product-focused compositions, and social-friendly layouts created a lifestyle world around the brand without losing product visibility.",
+      "execution": "Developed the campaign concept, tagline, visual direction, product compositions, and social-first advertising assets. The system was adapted across feed content and campaign formats while maintaining consistent product presentation, typography, messaging, and brand identity.",
       "outcomes": [
-        "A memorable, ownable tagline for the brand",
-        "A warm lifestyle tone that stands out from typical beverage ads",
-        "Campaign assets built social-first for feed and stories"
+        "Created an ownable campaign idea connecting the brand with post-work social moments.",
+        "Established a warmer lifestyle direction for 3 SISTERS across social communication.",
+        "Built a flexible campaign system that could translate across multiple social formats and creative executions."
       ],
       "deliverables": [
-        "Campaign concept and tagline",
-        "Summer lifestyle creatives",
-        "Social-first advertising assets",
-        "Product hero visuals"
+        "Campaign Concept & Tagline",
+        "Creative Direction",
+        "Lifestyle Advertising Creatives",
+        "Product Hero Visuals"
       ],
       "results": [
         {
-          "label": "Strategy",
-          "value": "Campaign-led",
-          "note": "Developed promotional and seasonal content around product moments, audience engagement, and stronger brand visibility."
+          "label": "Idea",
+          "value": "Post-work",
+          "note": "Positioned 3 SISTERS around the emotional transition from work mode to relaxation and social time."
         },
         {
-          "label": "Creative",
-          "value": "Product Storytelling",
-          "note": "Created social-first visuals and campaign concepts that positioned 3 Sisters as a modern, engaging beverage brand."
+          "label": "Mood",
+          "value": "Golden hour",
+          "note": "Used warm lighting, relaxed environments, and product-focused compositions to create an inviting lifestyle identity."
         },
         {
-          "label": "Focus",
-          "value": "Awareness + Engagement",
-          "note": "Used creative content, community interaction, and paid social campaigns to expand visibility and encourage audience interaction."
+          "label": "Format",
+          "value": "Social-first",
+          "note": "Designed campaign assets specifically for fast-scrolling social feeds while maintaining strong product and message hierarchy."
         }
       ],
       "hero": {
-        "src": "/admin-uploads/1786526838189-6293d39e.jpeg",
+        "src": "/admin-uploads/1786599339822-2601ffac.jpeg",
         "alt": "3 SISTERS malt beverage campaign hero",
         "width": 1280,
         "height": 905
       },
       "gallery": [
         {
-          "src": "/admin-uploads/1786526916399-61297e2b.jpg",
+          "src": "/admin-uploads/1786599356296-6f4488c7.jpg",
           "alt": "3 SISTERS good times campaign creative",
+          "width": 1170,
+          "height": 1170
+        },
+        {
+          "src": "/admin-uploads/1786599368533-f32df7d2.webp",
+          "alt": "3 SISTERS summer campaign creative",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "src": "/admin-uploads/1786599374329-90dbcfdc.jpg",
+          "alt": "3 SISTERS three pours creative",
           "width": 1080,
           "height": 1350
         },
         {
-          "src": "/admin-uploads/1786526998969-ca9e4c62.jpg",
-          "alt": "3 SISTERS summer campaign creative",
-          "width": 1200,
-          "height": 1600
+          "src": "/admin-uploads/1786599381929-ee47e59f.jpg",
+          "alt": "3 SISTERS 1:1 social media creative",
+          "width": 1170,
+          "height": 780
+        },
+        {
+          "src": "/admin-uploads/1786599395853-0b2350d2.webp",
+          "alt": "3 SISTERS Malt Beverages visual",
+          "width": 1079,
+          "height": 7936
         }
       ],
-      "accent": "#a06518"
+      "accent": "#cd8323"
     },
     {
       "slug": "superchef",
@@ -334,15 +383,15 @@
       "brand": "SUPERCHEF NEPAL",
       "category": "Food Advertising / Product Marketing",
       "year": "2025",
-      "role": "Creative Direction · Product Advertising · Promotional Design",
+      "role": "Creative Direction · Product Advertising · Social Media Design · Promotional Design",
       "tagline": "Food products that look as good as they taste.",
-      "summary": "Clear, appetite-forward advertising for food products — kidney beans, baked beans and campaign creatives built for retail and social communication.",
-      "overview": "SUPERCHEF products live in the everyday kitchen. The creative goal was simple and honest: communicate the product clearly, make it look genuinely appetising, and keep the message easy to read at a glance.",
-      "challenge": "Food advertising has to fight for appetite and attention at the same time. Messaging needs to be instant — what it is, why it's good — without turning into a wall of claims.",
-      "direction": "Product-first and clean. Hero shots of the product with bold, direct type. Warm tones that read as cooked and ready-to-serve, paired with short copy that states the benefit plainly.",
-      "execution": "Produced product creatives and promotional designs across the range. Kept packaging and branding consistent while using composition and light to make the contents the hero.",
+      "summary": "Product-focused food advertising designed to make everyday SUPERCHEF products clearer, more appetising, and more engaging across digital platforms.",
+      "overview": "SUPERCHEF operates across everyday food categories where product communication needs to be immediate and relatable. I focused on creating advertising that made the products visually appealing while keeping the message clear, accessible, and commercially relevant.",
+      "challenge": "Food advertising has to communicate product value quickly while creating appetite and attention. The challenge was balancing strong visual appeal with clear product communication without overwhelming the audience with unnecessary messaging.",
+      "direction": "The creative direction was product-first, using appetising food styling, strong product hierarchy, clean compositions, and direct messaging. Visuals were designed to make the product instantly recognisable while creating a stronger emotional connection with everyday food occasions.",
+      "execution": "Created product advertising, promotional creatives, social media designs, and campaign visuals across the SUPERCHEF range. I combined product photography, graphic design, composition, typography, and brand consistency to develop content suitable for both social and promotional communication.",
       "outcomes": [
-        "Clear, appetite-driven product communication",
+        "Created clearer and more appetising communication for everyday food products.",
         "Consistent promotional system across the range",
         "Assets that work in retail and social contexts"
       ],
@@ -354,45 +403,51 @@
       ],
       "results": [
         {
-          "label": "Strategy",
-          "value": "Everyday Relevance",
-          "note": "Built content around product utility, food culture, promotional moments, and relatable everyday consumption occasions."
+          "label": "Clarity",
+          "value": "Product-first",
+          "note": "Every frame communicates exactly what is inside the tin."
         },
         {
-          "label": "Creative",
-          "value": "Food-led",
-          "note": "Developed product and food-focused creatives designed to communicate quality, usability, and brand personality across social platforms."
+          "label": "Appeal",
+          "value": "Appetite-led",
+          "note": "Warm, cooked-in, ready-to-serve visual language."
         },
         {
-          "label": "Focus",
-          "value": "Digital Presence",
-          "note": "Maintained consistent social communication while using performance insights and market trends to improve content direction."
+          "label": "System",
+          "value": "Consistent",
+          "note": "One design language across the whole range."
         }
       ],
       "hero": {
-        "src": "/admin-uploads/1786526754168-5c69d6ef.jpeg",
+        "src": "/admin-uploads/1786599612629-3dc6189e.jpeg",
         "alt": "SUPERCHEF food products campaign hero",
         "width": 1080,
         "height": 1350
       },
       "gallery": [
         {
-          "src": "/admin-uploads/1786527622830-7d825a39.jpg",
+          "src": "/admin-uploads/1786599622549-100b31a0.jpg",
           "alt": "SUPERCHEF kidney beans product creative",
           "width": 1254,
           "height": 1254
         },
         {
-          "src": "/admin-uploads/1786527666488-04919e5a.jpg",
-          "alt": "SUPERCHEF promotional campaign creative",
-          "width": 4096,
-          "height": 4096
+          "src": "/admin-uploads/1786600402114-ffa65bea.jpg",
+          "alt": "SUPERCHEF Mustard product creative",
+          "width": 1080,
+          "height": 1080
         },
         {
-          "src": "/projects/superchef/social-1.svg",
+          "src": "/admin-uploads/1786600410412-3c5c215d.jpg",
+          "alt": "SUPERCHEF promotional campaign creative",
+          "width": 1254,
+          "height": 1254
+        },
+        {
+          "src": "/admin-uploads/1786600422279-a13eab84.jpeg",
           "alt": "SUPERCHEF 1:1 social media creative",
-          "width": 720,
-          "height": 720
+          "width": 1122,
+          "height": 1402
         }
       ],
       "accent": "#ff6f5e"
@@ -404,11 +459,12 @@
     "Product Advertising",
     "Beverage",
     "Food",
-    "Campaigns"
+    "Campaigns",
+    "Educational Content"
   ],
   "galleryItems": [
     {
-      "src": "/admin-uploads/1786526347030-0d99fa20.jpg",
+      "src": "/admin-uploads/1786601608006-b5e674e6.jpg",
       "alt": "NAWON basil seed drink hero creative",
       "width": 1254,
       "height": 1254,
@@ -418,27 +474,27 @@
       ]
     },
     {
-      "src": "/admin-uploads/1786525920924-2bd3b0ce.webp",
+      "src": "/admin-uploads/1786601613620-4768b375.jpg",
       "alt": "3 SISTERS good times campaign creative",
-      "width": 1200,
-      "height": 1200,
+      "width": 1080,
+      "height": 1350,
       "categories": [
         "Campaigns",
         "Beverage"
       ]
     },
     {
-      "src": "/admin-uploads/1786526076945-aeeedb02.jpg",
-      "alt": "SUPERCHEF mustard product creative",
-      "width": 1080,
-      "height": 1080,
+      "src": "/admin-uploads/1786601619634-1e3c6796.jpeg",
+      "alt": "SUPERCHEF kidney beans product creative",
+      "width": 1122,
+      "height": 1402,
       "categories": [
         "Food",
         "Product Advertising"
       ]
     },
     {
-      "src": "/admin-uploads/1786526308998-ffe39d2e.jpg",
+      "src": "/admin-uploads/1786601629032-b43fb4f5.jpg",
       "alt": "NAWON square social media creative",
       "width": 1254,
       "height": 1254,
@@ -448,18 +504,18 @@
       ]
     },
     {
-      "src": "/admin-uploads/1786525850557-4e3df57e.webp",
+      "src": "/admin-uploads/1786601636304-278c2c2f.png",
       "alt": "3 SISTERS summer campaign visual",
-      "width": 1079,
-      "height": 7936,
+      "width": 1086,
+      "height": 1448,
       "categories": [
         "Campaigns",
         "Beverage"
       ]
     },
     {
-      "src": "/admin-uploads/1786526020629-636b73bf.jpg",
-      "alt": "SUPERCHEF Coconut milk product creative",
+      "src": "/admin-uploads/1786601643173-14ae8dda.jpg",
+      "alt": "SUPERCHEF baked beans product creative",
       "width": 1254,
       "height": 1254,
       "categories": [
@@ -468,37 +524,37 @@
       ]
     },
     {
-      "src": "/admin-uploads/1786526394271-fef03d6f.jpg",
-      "alt": "NAWON basil seed drink",
-      "width": 1024,
-      "height": 1024,
+      "src": "/admin-uploads/1786601652400-3d49ea74.jpg",
+      "alt": "NAWON blueberry basil seed drink",
+      "width": 1254,
+      "height": 1254,
       "categories": [
         "Beverage",
         "Product Advertising"
       ]
     },
     {
-      "src": "/admin-uploads/1786525719885-9a5bcef1.jpg",
+      "src": "/admin-uploads/1786601666473-2bffd8d2.webp",
       "alt": "3 SISTERS square social media creative",
-      "width": 1170,
-      "height": 780,
+      "width": 1200,
+      "height": 1200,
       "categories": [
         "Social Media",
         "Beverage"
       ]
     },
     {
-      "src": "/admin-uploads/1786525547741-14a78cb1.jpeg",
+      "src": "/admin-uploads/1786601672753-da0aac90.jpg",
       "alt": "SUPERCHEF promotional campaign creative",
-      "width": 1122,
-      "height": 1402,
+      "width": 4096,
+      "height": 4096,
       "categories": [
         "Campaigns",
         "Food"
       ]
     },
     {
-      "src": "/admin-uploads/1786525506516-cf41281d.png",
+      "src": "/admin-uploads/1786601680521-a33af317.png",
       "alt": "NAWON kiwi mint basil seed drink",
       "width": 1024,
       "height": 1024,
@@ -508,17 +564,17 @@
       ]
     },
     {
-      "src": "/admin-uploads/1786525666604-22cb3d35.jpg",
+      "src": "/admin-uploads/1786601687943-fabe926b.jpg",
       "alt": "3 SISTERS three pours campaign creative",
       "width": 1170,
-      "height": 1170,
+      "height": 780,
       "categories": [
         "Campaigns",
         "Beverage"
       ]
     },
     {
-      "src": "/admin-uploads/1786525974580-a0c0482e.jpg",
+      "src": "/admin-uploads/1786601694641-00923c0b.jpg",
       "alt": "SUPERCHEF square social media creative",
       "width": 1254,
       "height": 1254,
@@ -528,18 +584,127 @@
       ]
     },
     {
-      "src": "/admin-uploads/1786526636265-151a4282.jpeg",
-      "alt": "British royal touch",
+      "src": "/admin-uploads/1786601703285-55331db2.jpeg",
+      "alt": "British color royal touch",
       "width": 1200,
       "height": 1200,
-      "categories": []
+      "categories": [
+        "Product Advertising"
+      ]
     },
     {
-      "src": "/admin-uploads/1786526656942-7c02cf4c.jpg",
-      "alt": "opal ",
+      "src": "/admin-uploads/1786601729848-aef0cf38.jpg",
+      "alt": "color bucket",
       "width": 1200,
       "height": 1200,
-      "categories": []
+      "categories": [
+        "Product Advertising"
+      ]
+    }
+  ],
+  "metaAdsInsights": [
+    {
+      "title": "Meta Ads Insights",
+      "insight": "Meta campaigns were planned, monitored, and optimized around reach, engagement, profile growth, and cost efficiency, using performance data to continuously refine targeting, creative direction, and campaign execution.",
+      "metrics": [
+        {
+          "label": "Campaign Reach",
+          "value": "262K+",
+          "primary": true
+        },
+        {
+          "label": "Profile Visits",
+          "value": "11.9K+"
+        },
+        {
+          "label": "Average Cost per Result",
+          "value": "$0.004"
+        }
+      ]
+    },
+    {
+      "title": "Paid Campaign Performance",
+      "insight": "Paid campaigns were supported by ongoing creative testing, audience monitoring, and performance analysis. I used campaign data to identify stronger creative directions, understand audience response, and improve how paid content supported overall brand visibility and profile growth.",
+      "metrics": [
+        {
+          "label": "Paid Reach",
+          "value": "262K+",
+          "primary": true
+        },
+        {
+          "label": "Profile Visits",
+          "value": "11.9K+"
+        },
+        {
+          "label": "Campaign Efficiency",
+          "value": "$0.004",
+          "note": "Average cost per result"
+        }
+      ]
+    }
+  ],
+  "performanceInsights": [
+    {
+      "title": "Overall Performance Insights",
+      "insight": "The combined results reflect a multi-channel approach to social media and digital marketing, combining consistent content execution, creative strategy, audience engagement, paid Meta campaigns, SEO, and website optimization to strengthen brand visibility and digital growth.",
+      "metrics": [
+        {
+          "label": "Audience Reach",
+          "value": "800.79K+",
+          "primary": true
+        },
+        {
+          "label": "Content Interactions",
+          "value": "9.8K+"
+        },
+        {
+          "label": "Profile Visits",
+          "value": "11.9K+"
+        },
+        {
+          "label": "New Followers",
+          "value": "1,087+"
+        },
+        {
+          "label": "Website Visits",
+          "value": "8.3K+"
+        },
+        {
+          "label": "Link Clicks",
+          "value": "6.9K+"
+        },
+        {
+          "label": "Paid Campaign Reach",
+          "value": "262K+"
+        }
+      ]
+    },
+    {
+      "title": "Digital Growth & Engagement",
+      "insight": "Beyond reach, the managed digital portfolio generated measurable audience and website activity. Content performance, community engagement, SEO, website management, and campaign optimization worked together to create stronger digital touchpoints and move audiences from discovery toward meaningful action.",
+      "metrics": [
+        {
+          "label": "Website Visits",
+          "value": "8.3K+",
+          "primary": true
+        },
+        {
+          "label": "Link Clicks",
+          "value": "6.9K+"
+        },
+        {
+          "label": "New Followers",
+          "value": "1,087+"
+        },
+        {
+          "label": "Content Interactions",
+          "value": "9.8K+"
+        },
+        {
+          "label": "Audience Reach",
+          "value": "800.79K+"
+        }
+      ]
     }
   ]
 }

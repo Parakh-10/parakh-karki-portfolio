@@ -393,7 +393,7 @@
     "Food",
     "Campaigns"
   ],
-  "galleryItems": [
+"galleryItems": [
     {
       "src": "/projects/nawon/hero.svg",
       "alt": "NAWON basil seed drink hero creative",
@@ -478,5 +478,58 @@
       "height": 720,
       "categories": ["Social Media", "Food"]
     }
-  ]
+  ],
+  "metaAdsInsights": {
+    "title": "Meta Ads Insights",
+    "insight": "Meta campaigns were planned, monitored, and optimized around reach, engagement, profile growth, and cost efficiency, using performance data to continuously refine targeting, creative direction, and campaign execution.",
+    "metrics": [
+      {
+        "label": "Campaign Reach",
+        "value": "262K+",
+        "primary": true
+      },
+      {
+        "label": "Profile Visits",
+        "value": "11.9K+"
+      },
+      {
+        "label": "Average Cost per Result",
+        "value": "$0.004"
+      }
+    ]
+  },
+  "performanceInsights": {
+    "title": "Overall Performance Insights",
+    "insight": "The combined results reflect a multi-channel approach to social media and digital marketing, combining consistent content execution, creative strategy, audience engagement, paid Meta campaigns, SEO, and website optimization to strengthen brand visibility and digital growth.",
+    "metrics": [
+      {
+        "label": "Audience Reach",
+        "value": "800.79K+"
+      },
+      {
+        "label": "Content Interactions",
+        "value": "9.8K+"
+      },
+      {
+        "label": "Profile Visits",
+        "value": "11.9K+"
+      },
+      {
+        "label": "New Followers",
+        "value": "1,087+"
+      },
+      {
+        "label": "Website Visits",
+        "value": "8.3K+"
+      },
+      {
+        "label": "Link Clicks",
+        "value": "6.9K+"
+      },
+      {
+        "label": "Paid Campaign Reach",
+        "value": "262K+"
+      }
+    ]
+  }
 }
