@@ -48,15 +48,40 @@
     "adminHint": "Admin panel — changes are saved to content.json"
   },
   "stats": [
-    { "value": "1.5+", "label": "Years of Experience", "numeric": true },
-    { "value": "3", "label": "Featured Brands", "numeric": true },
-    { "value": "Multi-platform", "label": "Social Media Management", "numeric": false },
-    { "value": "Creative + Strategy", "label": "Core Focus", "numeric": false }
+    {
+      "value": "1.5+",
+      "label": "Years of Experience",
+      "numeric": true
+    },
+    {
+      "value": "3",
+      "label": "Featured Brands",
+      "numeric": true
+    },
+    {
+      "value": "Multi-platform",
+      "label": "Social Media Management",
+      "numeric": false
+    },
+    {
+      "value": "Creative + Strategy",
+      "label": "Core Focus",
+      "numeric": false
+    }
   ],
   "brands": [
-    { "name": "NAWON", "descriptor": "Basil Seed Drinks" },
-    { "name": "3 SISTERS", "descriptor": "Malt Beverages" },
-    { "name": "SUPERCHEF", "descriptor": "Food Products" }
+    {
+      "name": "NAWON",
+      "descriptor": "Basil Seed Drinks"
+    },
+    {
+      "name": "3 SISTERS",
+      "descriptor": "Malt Beverages"
+    },
+    {
+      "name": "SUPERCHEF",
+      "descriptor": "Food Products"
+    }
   ],
   "services": [
     {
@@ -152,6 +177,12 @@
       "description": "Leading social media direction and creative output — content strategy, campaign execution and visual design across the brand portfolio."
     },
     {
+      "role": "Digital Marketing Executive (Contract)",
+      "company": "Dotcom of America · Remote, United States",
+      "period": "August 2026 — October 2026",
+      "description": "Worked remotely with a US-based company to grow its local visibility through social media and Google Business Profile management. I managed and published social and Google Business Profile content, wrote SEO-focused captions built around relevant services, products and local search keywords, and kept profiles current with updates, posts, photos, services and customer-facing information. I developed digital content aligned with business objectives and target audiences, supported local SEO and online presence through consistent, keyword-driven content, and monitored performance and customer interactions to improve visibility and engagement."
+    },
+    {
       "role": "Social Media Handler",
       "company": "British Color Industries Pvt. Ltd.",
       "period": "February 2024 — December 2025",
@@ -164,7 +195,7 @@
       "number": "01",
       "brand": "NAWON",
       "category": "Product Advertising / Social Media",
-      "year": "2025",
+      "year": "2026",
       "role": "Creative Direction · Social Media Design · Product Advertising",
       "tagline": "Basil seed drinks, presented like the product they deserve to be.",
       "summary": "Product-first advertising and social creative for a basil seed drink range — ingredient storytelling across kiwi mint, blueberry and the signature basil seed blend.",
@@ -239,7 +270,7 @@
       "number": "02",
       "brand": "3 SISTERS",
       "category": "Beverage Campaign / Social Media",
-      "year": "2025",
+      "year": "2026",
       "role": "Creative Direction · Campaign Concept · Social-First Advertising",
       "tagline": "“Work ends. Good times begin.”",
       "summary": "A social-first beverage campaign for 3 SISTERS malt — lifestyle positioning, summer energy and the golden idea that good times belong after the clock out.",
@@ -314,7 +345,7 @@
       "number": "03",
       "brand": "SUPERCHEF",
       "category": "Food Advertising / Product Marketing",
-      "year": "2025",
+      "year": "2026",
       "role": "Creative Direction · Product Advertising · Promotional Design",
       "tagline": "Food products that look as good as they taste.",
       "summary": "Clear, appetite-forward advertising for food products — kidney beans, baked beans and campaign creatives built for retail and social communication.",
@@ -393,90 +424,126 @@
     "Food",
     "Campaigns"
   ],
-"galleryItems": [
+  "galleryItems": [
     {
       "src": "/projects/nawon/hero.svg",
       "alt": "NAWON basil seed drink hero creative",
       "width": 900,
       "height": 1125,
-      "categories": ["Product Advertising", "Beverage"]
+      "categories": [
+        "Product Advertising",
+        "Beverage"
+      ]
     },
     {
       "src": "/projects/three-sisters/good-times.svg",
       "alt": "3 SISTERS good times campaign creative",
       "width": 720,
       "height": 900,
-      "categories": ["Campaigns", "Beverage"]
+      "categories": [
+        "Campaigns",
+        "Beverage"
+      ]
     },
     {
       "src": "/projects/superchef/kidney-beans.svg",
       "alt": "SUPERCHEF kidney beans product creative",
       "width": 720,
       "height": 900,
-      "categories": ["Food", "Product Advertising"]
+      "categories": [
+        "Food",
+        "Product Advertising"
+      ]
     },
     {
       "src": "/projects/nawon/social-1.svg",
       "alt": "NAWON square social media creative",
       "width": 720,
       "height": 720,
-      "categories": ["Social Media", "Beverage"]
+      "categories": [
+        "Social Media",
+        "Beverage"
+      ]
     },
     {
       "src": "/projects/three-sisters/summer.svg",
       "alt": "3 SISTERS summer campaign visual",
       "width": 720,
       "height": 900,
-      "categories": ["Campaigns", "Beverage"]
+      "categories": [
+        "Campaigns",
+        "Beverage"
+      ]
     },
     {
       "src": "/projects/superchef/baked-beans.svg",
       "alt": "SUPERCHEF baked beans product creative",
       "width": 720,
       "height": 900,
-      "categories": ["Food", "Product Advertising"]
+      "categories": [
+        "Food",
+        "Product Advertising"
+      ]
     },
     {
       "src": "/projects/nawon/blueberry.svg",
       "alt": "NAWON blueberry basil seed drink",
       "width": 720,
       "height": 900,
-      "categories": ["Beverage", "Product Advertising"]
+      "categories": [
+        "Beverage",
+        "Product Advertising"
+      ]
     },
     {
       "src": "/projects/three-sisters/social-1.svg",
       "alt": "3 SISTERS square social media creative",
       "width": 720,
       "height": 720,
-      "categories": ["Social Media", "Beverage"]
+      "categories": [
+        "Social Media",
+        "Beverage"
+      ]
     },
     {
       "src": "/projects/superchef/promo.svg",
       "alt": "SUPERCHEF promotional campaign creative",
       "width": 720,
       "height": 900,
-      "categories": ["Campaigns", "Food"]
+      "categories": [
+        "Campaigns",
+        "Food"
+      ]
     },
     {
       "src": "/projects/nawon/kiwi-mint.svg",
       "alt": "NAWON kiwi mint basil seed drink",
       "width": 720,
       "height": 900,
-      "categories": ["Beverage", "Product Advertising"]
+      "categories": [
+        "Beverage",
+        "Product Advertising"
+      ]
     },
     {
       "src": "/projects/three-sisters/three-pour.svg",
       "alt": "3 SISTERS three pours campaign creative",
       "width": 720,
       "height": 900,
-      "categories": ["Campaigns", "Beverage"]
+      "categories": [
+        "Campaigns",
+        "Beverage"
+      ]
     },
     {
       "src": "/projects/superchef/social-1.svg",
       "alt": "SUPERCHEF square social media creative",
       "width": 720,
       "height": 720,
-      "categories": ["Social Media", "Food"]
+      "categories": [
+        "Social Media",
+        "Food"
+      ]
     }
   ],
   "metaAdsInsights": {

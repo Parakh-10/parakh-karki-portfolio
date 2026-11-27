@@ -88,6 +88,8 @@ export interface GalleryItem {
   width: number;
   height: number;
   categories: string[];
+  /** Optional brand label shown on hover. Falls back to the alt text. */
+  brand?: string;
 }
 
 export interface ContactInfo {

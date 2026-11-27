@@ -71,9 +71,6 @@ export function Footer({
 
         <div className="mt-14 flex flex-col gap-3 border-t border-[var(--line)] pt-6 text-xs text-[var(--muted)] md:flex-row md:items-center md:justify-between">
           <span>© {new Date().getFullYear()} Parakh Karki. All rights reserved.</span>
-          <a href="/admin" className="transition-colors duration-300 hover:text-[var(--accent)]">
-            Admin
-          </a>
         </div>
       </div>
     </footer>

@@ -26,7 +26,7 @@ export function Contact({ contact }: { contact: ContactInfo }) {
     },
     {
       label: "Instagram",
-      value: "@parakhkarki",
+      value: `@${contact.instagram.replace(/\/+$/, "").split("/").pop() ?? ""}`,
       href: contact.instagram,
       icon: InstagramIcon,
     },

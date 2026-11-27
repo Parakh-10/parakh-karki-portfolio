@@ -24,12 +24,16 @@ export function Gallery({
       ? galleryItems
       : galleryItems.filter((item) => item.categories.includes(active));
 
-  const brandOf = (src: string) =>
-    src.includes("nawon")
-      ? "NAWON"
-      : src.includes("three-sisters")
-        ? "3 SISTERS"
-        : "SUPERCHEF";
+  const brandOf = (item: GalleryItem) => {
+    if (item.brand) return item.brand;
+    const alt = item.alt.toLowerCase();
+    if (alt.includes("nawon")) return "NAWON";
+    if (alt.includes("3 sisters") || alt.includes("three sisters")) return "3 SISTERS";
+    if (alt.includes("superchef")) return "SUPERCHEF";
+    if (alt.includes("british color")) return "BRITISH COLOR";
+    if (alt.includes("color bucket")) return "BRITISH COLOR";
+    return "";
+  };
 
   return (
     <section id="gallery" className="border-t border-[var(--line)] bg-[var(--bg-2)] py-24 md:py-36" aria-label="Portfolio gallery">
@@ -96,7 +100,7 @@ export function Gallery({
                 <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
                 <div className="absolute inset-x-0 bottom-0 flex translate-y-3 items-center justify-between p-5 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
                   <span className="text-xs font-semibold uppercase tracking-[0.2em] text-white">
-                    {brandOf(item.src)}
+                    {brandOf(item)}
                   </span>
                   <span className="text-[11px] uppercase tracking-[0.14em] text-white/70">
                     {item.categories[0]}

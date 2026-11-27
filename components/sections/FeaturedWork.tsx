@@ -52,27 +52,41 @@ export function FeaturedWork({ projects }: { projects: Project[] }) {
                     i % 2 === 1 ? "md:ml-auto" : ""
                   }`}
                 >
-                  <div className="relative aspect-[16/9] overflow-hidden sm:aspect-[21/9]">
-                    <Image
-                      src={project.hero.src}
-                      alt={project.hero.alt}
-                      width={project.hero.width}
-                      height={project.hero.height}
-                      sizes="(max-width: 768px) 100vw, (max-width: 1024px) 90vw, 80vw"
-                      className="h-full w-full object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+                  <div
+                    className="relative aspect-[4/3] overflow-hidden sm:aspect-[21/9]"
+                    style={{
+                      background: `linear-gradient(135deg, ${project.accent}, #0b0b0b 85%)`,
+                    }}
+                  >
+                    <div className="absolute inset-0 flex gap-3 p-3 md:gap-5 md:p-6">
+                      {project.gallery.slice(0, 3).map((img, n) => (
+                        <div
+                          key={img.src}
+                          className={`relative flex-1 overflow-hidden rounded-xl shadow-2xl shadow-black/40 ${
+                            n === 2 ? "hidden sm:block" : ""
+                          }`}
+                        >
+                          <Image
+                            src={img.src}
+                            alt={img.alt}
+                            fill
+                            sizes="(max-width: 640px) 50vw, 30vw"
+                            className="object-cover transition-transform duration-[1200ms] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.05]"
+                          />
+                        </div>
+                      ))}
+                    </div>
                   </div>
 
-                  <div className="absolute inset-x-0 bottom-0 flex flex-col gap-3 p-6 md:p-10">
-                    <p className="text-xs font-medium uppercase tracking-[0.24em] text-white/70">
+                  <div className="relative flex flex-col gap-2 p-6 md:p-8">
+                    <p className="text-xs font-medium uppercase tracking-[0.24em] text-[var(--muted)]">
                       {project.category}
                     </p>
                     <div className="flex items-end justify-between gap-6">
-                      <h3 className="text-3xl font-extrabold tracking-[-0.02em] text-white md:text-5xl">
+                      <h3 className="text-3xl font-extrabold tracking-[-0.02em] text-[var(--fg)] md:text-5xl">
                         {project.brand}
                       </h3>
-                      <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-white/25 text-white transition-all duration-500 group-hover:rotate-45 group-hover:border-[#E53935] group-hover:bg-[#E53935]">
+                      <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full border border-[var(--line)] text-[var(--fg)] transition-all duration-500 group-hover:rotate-45 group-hover:border-[#E53935] group-hover:bg-[#E53935]">
                         <ArrowUpRight className="h-5 w-5" />
                       </span>
                     </div>

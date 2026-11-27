@@ -36,13 +36,13 @@ const POSITIONS = [
 ];
 
 function buildCards(projects: Project[]): FloatCard[] {
+  // Round-robin across brands so the hero shows real creatives, not logos.
   const sources: { src: string; alt: string; width: number; height: number }[] = [];
-  for (const p of projects) {
-    if (sources.length >= 4) break;
-    sources.push(p.hero);
-    for (const g of p.gallery) {
+  const maxDepth = Math.max(0, ...projects.map((p) => p.gallery.length));
+  for (let d = 0; d < maxDepth && sources.length < 4; d++) {
+    for (const p of projects) {
       if (sources.length >= 4) break;
-      sources.push(g);
+      if (p.gallery[d]) sources.push(p.gallery[d]);
     }
   }
   return sources.slice(0, 4).map((s, i) => ({

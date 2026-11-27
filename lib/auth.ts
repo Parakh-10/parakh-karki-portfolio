@@ -25,7 +25,26 @@ function hashPassword(password: string, salt: string): string {
   return derived.toString("base64");
 }
 
+/**
+ * Production: credentials come from environment variables (set them in Vercel):
+ *   ADMIN_PASSWORD      - the admin password
+ *   ADMIN_TOKEN_SECRET  - a long random string (e.g. `openssl rand -hex 32`)
+ * Local dev: falls back to content/auth.json (git-ignored).
+ */
+function envAuth(): AuthRecord | null {
+  const password = process.env.ADMIN_PASSWORD;
+  const tokenSecret = process.env.ADMIN_TOKEN_SECRET;
+  if (!password || !tokenSecret || tokenSecret.length < 32) return null;
+  const salt = createHmac("sha256", tokenSecret).update("pk-admin-salt").digest("hex");
+  return { salt, passwordHash: hashPassword(password, salt), tokenSecret };
+}
+
 async function readAuth(): Promise<AuthRecord> {
+  const fromEnv = envAuth();
+  if (fromEnv) return fromEnv;
+  if (process.env.NODE_ENV === "production") {
+    throw new Error("Admin is disabled: set ADMIN_PASSWORD and ADMIN_TOKEN_SECRET.");
+  }
   try {
     const raw = await readFile(AUTH_PATH, "utf8");
     const parsed = JSON.parse(raw) as AuthRecord;
@@ -60,6 +79,9 @@ export async function verifyPassword(password: string): Promise<boolean> {
 
 /** Sets a new password (writes a fresh salt + hash). */
 export async function setPassword(nextPassword: string): Promise<void> {
+  if (envAuth()) {
+    throw new Error("Password is managed via the ADMIN_PASSWORD environment variable.");
+  }
   const auth = await readAuth();
   const salt = randomBytes(16).toString("hex");
   const record: AuthRecord = {

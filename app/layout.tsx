@@ -36,9 +36,9 @@ export const metadata: Metadata = {
     description: site.description,
     images: [
       {
-        url: "/brand/logo.svg",
-        width: 480,
-        height: 160,
+        url: "/og.png",
+        width: 1200,
+        height: 630,
         alt: site.name,
       },
     ],
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Parakh Karki — Creative Marketing & Social Media Executive",
     description: site.description,
-    images: ["/brand/logo.svg"],
+    images: ["/og.png"],
   },
   robots: {
     index: true,
