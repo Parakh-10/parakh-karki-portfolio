@@ -19,6 +19,14 @@ const ACTION_BARS = [
   { label: "New followers", value: 1087, display: "1,087+" },
 ];
 
+/**
+ * 3 Sisters case chart (Meta Insights, Facebook + Instagram views).
+ * Fill THREE_SISTERS_PERIOD once the date range of the screenshot is confirmed,
+ * e.g. "Jan 1 – Nov 28, 2026". It is shown under the chart when not empty.
+ */
+const THREE_SISTERS = { ads: 401167, organic: 41867, viewers: 232047 };
+const THREE_SISTERS_PERIOD = "";
+
 /** Animates a display string like "800K+", "$0.004" or "2+" from 0. */
 function AnimatedValue({ value }: { value: string }) {
   const ref = useRef<HTMLSpanElement>(null);
@@ -44,6 +52,104 @@ function AnimatedValue({ value }: { value: string }) {
   }, [inView, value, reduce]);
 
   return <span ref={ref}>{display}</span>;
+}
+
+
+function ThreeSistersCard({ reduce }: { reduce: boolean }) {
+  const { ads, organic, viewers } = THREE_SISTERS;
+  const total = ads + organic;
+  const adsShare = ads / total;
+  const adsPct = Math.round(adsShare * 100);
+  const rows = [
+    { label: "From ads (paid)", value: "401K", pct: `${adsPct}%`, dot: "bg-[var(--accent)]" },
+    { label: "From organic", value: "41.9K", pct: `${100 - adsPct}%`, dot: "bg-[var(--fg)] opacity-80" },
+  ];
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 32 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.25 }}
+      transition={{ duration: 0.9, ease: EASE }}
+      className="rounded-3xl border border-[var(--line)] bg-[var(--card)] p-8 md:p-10 lg:col-span-12"
+    >
+      <div className="grid items-center gap-10 lg:grid-cols-12">
+        <div className="relative mx-auto h-64 w-64 lg:col-span-4">
+          <svg
+            viewBox="0 0 200 200"
+            role="img"
+            aria-label={`3 Sisters views: ${adsPct}% from ads, ${100 - adsPct}% organic`}
+            className="h-full w-full -rotate-90"
+          >
+            <circle cx="100" cy="100" r="78" fill="none" stroke="currentColor" strokeWidth="22" className="text-[var(--fg)] opacity-80" />
+            <motion.circle
+              cx="100"
+              cy="100"
+              r="78"
+              fill="none"
+              stroke="var(--accent)"
+              strokeWidth="22"
+              initial={reduce ? { pathLength: adsShare } : { pathLength: 0 }}
+              whileInView={{ pathLength: adsShare }}
+              viewport={{ once: true, amount: 0.5 }}
+              transition={{ duration: 1.6, ease: EASE, delay: 0.2 }}
+            />
+          </svg>
+          <div className="absolute inset-0 grid place-items-center text-center">
+            <div>
+              <p className="text-4xl font-extrabold tracking-[-0.04em] text-[var(--fg)]">
+                <AnimatedValue value="443K" />
+              </p>
+              <p className="mt-1 text-xs font-medium uppercase tracking-[0.18em] text-[var(--muted)]">
+                Total views
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="lg:col-span-8">
+          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[var(--muted)]">
+            Case in point · 3 Sisters
+          </p>
+          <h3 className="mt-3 text-2xl font-extrabold tracking-[-0.02em] text-[var(--fg)] md:text-3xl">
+            Paid-led reach, with organic on the rise
+          </h3>
+          <p className="mt-4 max-w-xl text-pretty leading-relaxed text-[var(--muted)]">
+            On the brand where I ran Meta Ads, {adsPct}% of views came from paid
+            campaigns, while organic views grew 92.5% against the previous period.
+          </p>
+
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            {rows.map((r) => (
+              <li key={r.label} className="rounded-2xl border border-[var(--line)] p-5">
+                <div className="flex items-center gap-2.5 text-sm font-medium text-[var(--muted)]">
+                  <span className={`h-2.5 w-2.5 rounded-full ${r.dot}`} />
+                  {r.label}
+                </div>
+                <div className="mt-2 flex items-baseline gap-3">
+                  <span className="text-3xl font-extrabold tracking-[-0.03em] text-[var(--fg)]">
+                    <AnimatedValue value={r.value} />
+                  </span>
+                  <span className="text-sm font-semibold text-[var(--muted)]">{r.pct}</span>
+                </div>
+              </li>
+            ))}
+          </ul>
+
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-[var(--muted)]">
+            <span>
+              <strong className="font-extrabold text-[var(--fg)]">
+                {Math.round(viewers / 1000)}K
+              </strong>{" "}
+              unique viewers
+            </span>
+            <span>Source: Meta Insights, Facebook &amp; Instagram</span>
+            {THREE_SISTERS_PERIOD && <span>{THREE_SISTERS_PERIOD}</span>}
+          </div>
+        </div>
+      </div>
+    </motion.div>
+  );
 }
 
 function findStat(stats: Stat[], label: string, fallback: string) {
@@ -114,13 +220,13 @@ export function Stats({ stats }: { stats: Stat[] }) {
             </svg>
 
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[var(--muted)]">
-              Audience reach
+              Combined audience reach
             </p>
             <p className="mt-6 text-[clamp(4rem,9vw,7.5rem)] font-extrabold leading-none tracking-[-0.05em] text-[var(--fg)]">
               <AnimatedValue value={reach} />
             </p>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-[var(--muted)]">
-              People reached across the managed social portfolio in six months.
+              Total reach across all managed brand pages combined, in six months.
             </p>
 
             <div className="mt-10 grid grid-cols-2 gap-6 border-t border-[var(--line)] pt-6">
@@ -184,6 +290,9 @@ export function Stats({ stats }: { stats: Stat[] }) {
               ))}
             </ul>
           </motion.div>
+
+          {/* 3 Sisters case chart */}
+          <ThreeSistersCard reduce={!!reduce} />
 
           {/* Credibility strip */}
           <div className="grid grid-cols-2 gap-5 lg:col-span-12">
