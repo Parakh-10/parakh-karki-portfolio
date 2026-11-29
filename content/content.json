@@ -57,8 +57,8 @@
       "numeric": true
     },
     {
-      "value": "3",
-      "label": "FMCG Brands Managed",
+      "value": "6+",
+      "label": "Brands & Accounts Managed",
       "numeric": false
     },
     {
@@ -211,19 +211,38 @@
       "role": "Social Media Executive",
       "company": "Equity Trade International",
       "period": "January 2026 — Present",
-      "description": "I lead the social media and digital marketing efforts for 3 FMCG brands:  Nawon Basil Seed Drink, 3 Sisters Drink Nepal, and SuperChef. My role spans strategy, content planning, creative direction, campaign execution, community engagement, and performance analysis — turning brand objectives into consistent digital communication. Within six months, the managed social portfolio generated 800.79K+ reach, 9.8K+ content interactions, 11.9K+ profile visits, and 1,087+ new followers. I also plan and optimize Meta Ads campaigns, generating 262K+ campaign reach while using performance data to refine creative and targeting decisions. Beyond social media, I handle SEO, website CMS and content management, product photography, and digital performance tracking, contributing to 8.3K+ website visits and 6.9K+ link clicks."
+      "description": "I lead the social media and digital marketing efforts for 3 FMCG brands:  Nawon Basil Seed Drink, 3 Sisters Drink Nepal, and SuperChef. My role spans strategy, content planning, creative direction, campaign execution, community engagement, and performance analysis — turning brand objectives into consistent digital communication. Within six months, the managed social portfolio generated 800.79K+ reach, 9.8K+ content interactions, 11.9K+ profile visits, and 1,087+ new followers. I also plan and optimize Meta Ads campaigns, generating 262K+ campaign reach while using performance data to refine creative and targeting decisions. Beyond social media, I handle SEO, website CMS and content management, product photography, and digital performance tracking, contributing to 8.3K+ website visits and 6.9K+ link clicks.",
+      "tags": [
+        "800.79K+ Reach",
+        "262K+ Paid Reach",
+        "11.9K+ Profile Visits",
+        "1,087+ New Followers",
+        "8.3K+ Website Visits"
+      ]
     },
     {
       "role": "Digital Marketing Executive (Contract)",
       "company": "Dotcom of America · Remote, United States",
       "period": "August 2026 — October 2026",
-      "description": "Worked remotely with a US-based company to grow its local visibility through social media and Google Business Profile management. I managed and published social and Google Business Profile content, wrote SEO-focused captions built around relevant services, products and local search keywords, and kept profiles current with updates, posts, photos, services and customer-facing information. I developed digital content aligned with business objectives and target audiences, supported local SEO and online presence through consistent, keyword-driven content, and monitored performance and customer interactions to improve visibility and engagement."
+      "description": "Worked remotely with a US-based company to grow its local visibility through social media and Google Business Profile management. I managed and published social and Google Business Profile content, wrote SEO-focused captions built around relevant services, products and local search keywords, and kept profiles current with updates, posts, photos, services and customer-facing information. I developed digital content aligned with business objectives and target audiences, supported local SEO and online presence through consistent, keyword-driven content, and monitored performance and customer interactions to improve visibility and engagement.",
+      "tags": [
+        "Google Business Profile",
+        "Local SEO",
+        "SEO Captions",
+        "US Client · Remote"
+      ]
     },
     {
       "role": "Social Media Handler",
       "company": "British Color Industries Pvt. Ltd.",
       "period": "February 2024 — December 2025",
-      "description": "I managed day-to-day social media operations and digital content execution, helping maintain a consistent and engaging brand presence across digital platforms. My work covered content planning, creative development, publishing, promotional campaigns, and community management — taking content from concept through execution while keeping brand communication consistent. I created and optimized audience-focused content to strengthen visibility and engagement, while regularly monitoring reach, performance, and audience behaviour to identify opportunities for improvement. I also managed ongoing customer interactions and community communication, building a responsive digital presence and maintaining meaningful connections with the audience."
+      "description": "I managed day-to-day social media operations and digital content execution, helping maintain a consistent and engaging brand presence across digital platforms. My work covered content planning, creative development, publishing, promotional campaigns, and community management — taking content from concept through execution while keeping brand communication consistent. I created and optimized audience-focused content to strengthen visibility and engagement, while regularly monitoring reach, performance, and audience behaviour to identify opportunities for improvement. I also managed ongoing customer interactions and community communication, building a responsive digital presence and maintaining meaningful connections with the audience.",
+      "tags": [
+        "Content Publishing",
+        "Campaigns",
+        "Community Management",
+        "Performance Reporting"
+      ]
     }
   ],
   "projects": [

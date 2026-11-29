@@ -163,7 +163,7 @@ export function Stats({ stats }: { stats: Stat[] }) {
   const reach = findStat(stats, "Audience Reach", "800K+");
   const paid = findStat(stats, "Paid Campaign Reach", "262K+");
   const years = findStat(stats, "Years of Experience", "2+");
-  const brands = findStat(stats, "FMCG Brands Managed", "3");
+  const brands = findStat(stats, "Brands & Accounts Managed", "6+");
 
   return (
     <section
@@ -298,7 +298,7 @@ export function Stats({ stats }: { stats: Stat[] }) {
           <div className="grid grid-cols-2 gap-5 lg:col-span-12">
             {[
               { value: years, label: "Years of experience" },
-              { value: brands, label: "FMCG brands managed" },
+              { value: brands, label: "Brands & accounts managed" },
             ].map((item, i) => (
               <motion.div
                 key={item.label}
