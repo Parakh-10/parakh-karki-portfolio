@@ -174,19 +174,38 @@
       "role": "Social Media Executive",
       "company": "Equity Trade International",
       "period": "January 2026 — Present",
-      "description": "Leading social media direction and creative output — content strategy, campaign execution and visual design across the brand portfolio."
+      "description": "Leading social media direction and creative output — content strategy, campaign execution and visual design across the brand portfolio.",
+      "tags": [
+        "800.79K+ Reach",
+        "262K+ Paid Reach",
+        "11.9K+ Profile Visits",
+        "1,087+ New Followers",
+        "8.3K+ Website Visits"
+      ]
     },
     {
       "role": "Digital Marketing Executive (Contract)",
       "company": "Dotcom of America · Remote, United States",
       "period": "August 2026 — October 2026",
-      "description": "Worked remotely with a US-based company to grow its local visibility through social media and Google Business Profile management. I managed and published social and Google Business Profile content, wrote SEO-focused captions built around relevant services, products and local search keywords, and kept profiles current with updates, posts, photos, services and customer-facing information. I developed digital content aligned with business objectives and target audiences, supported local SEO and online presence through consistent, keyword-driven content, and monitored performance and customer interactions to improve visibility and engagement."
+      "description": "Worked remotely with a US-based company to grow its local visibility through social media and Google Business Profile management. I managed and published social and Google Business Profile content, wrote SEO-focused captions built around relevant services, products and local search keywords, and kept profiles current with updates, posts, photos, services and customer-facing information. I developed digital content aligned with business objectives and target audiences, supported local SEO and online presence through consistent, keyword-driven content, and monitored performance and customer interactions to improve visibility and engagement.",
+      "tags": [
+        "Google Business Profile",
+        "Local SEO",
+        "SEO Captions",
+        "US Client · Remote"
+      ]
     },
     {
       "role": "Social Media Handler",
       "company": "British Color Industries Pvt. Ltd.",
       "period": "February 2024 — December 2025",
-      "description": "Managed social channels end-to-end: content planning, publishing, community management, design and performance tracking."
+      "description": "Managed social channels end-to-end: content planning, publishing, community management, design and performance tracking.",
+      "tags": [
+        "Content Publishing",
+        "Campaigns",
+        "Community Management",
+        "Performance Reporting"
+      ]
     }
   ],
   "projects": [
@@ -238,6 +257,18 @@
         "height": 1125
       },
       "gallery": [
+        {
+          "src": "/admin-uploads/nawon-boba-queen-taro.jpg",
+          "alt": "NAWON Boba Queen taro bubble tea poster",
+          "width": 1122,
+          "height": 1402
+        },
+        {
+          "src": "/admin-uploads/nawon-boba-queen-countryside.jpg",
+          "alt": "NAWON Boba Queen brown sugar bubble tea poster",
+          "width": 1122,
+          "height": 1402
+        },
         {
           "src": "/projects/nawon/kiwi-mint.svg",
           "alt": "NAWON kiwi mint basil seed drink",
@@ -314,6 +345,24 @@
       },
       "gallery": [
         {
+          "src": "/admin-uploads/3s-cranberry-poster.jpg",
+          "alt": "3 SISTERS cranberry malt beverage poster",
+          "width": 1122,
+          "height": 1402
+        },
+        {
+          "src": "/admin-uploads/3s-strawberry-poster.jpg",
+          "alt": "3 SISTERS strawberry malt beverage poster",
+          "width": 1122,
+          "height": 1402
+        },
+        {
+          "src": "/admin-uploads/3s-cranberry-kiwi-poster.jpg",
+          "alt": "3 SISTERS cranberry and kiwi mint malt beverage poster",
+          "width": 1024,
+          "height": 1536
+        },
+        {
           "src": "/projects/three-sisters/good-times.svg",
           "alt": "3 SISTERS good times campaign creative",
           "width": 720,
@@ -389,6 +438,18 @@
       },
       "gallery": [
         {
+          "src": "/admin-uploads/superchef-dijon-mustard-poster.jpg",
+          "alt": "SUPERCHEF extra strong Dijon mustard poster",
+          "width": 1131,
+          "height": 1391
+        },
+        {
+          "src": "/admin-uploads/superchef-coconut-cream-poster.jpg",
+          "alt": "SUPERCHEF coconut cream poster",
+          "width": 1040,
+          "height": 1280
+        },
+        {
           "src": "/projects/superchef/kidney-beans.svg",
           "alt": "SUPERCHEF kidney beans product creative",
           "width": 720,
@@ -425,6 +486,46 @@
     "Campaigns"
   ],
   "galleryItems": [
+    {
+      "src": "/admin-uploads/superchef-dijon-mustard-poster.jpg",
+      "alt": "SUPERCHEF extra strong Dijon mustard poster",
+      "width": 1131,
+      "height": 1391,
+      "categories": [
+        "Product Advertising",
+        "Food"
+      ]
+    },
+    {
+      "src": "/admin-uploads/superchef-coconut-cream-poster.jpg",
+      "alt": "SUPERCHEF coconut cream poster",
+      "width": 1040,
+      "height": 1280,
+      "categories": [
+        "Product Advertising",
+        "Food"
+      ]
+    },
+    {
+      "src": "/admin-uploads/nawon-boba-queen-taro.jpg",
+      "alt": "NAWON Boba Queen taro bubble tea poster",
+      "width": 1122,
+      "height": 1402,
+      "categories": [
+        "Product Advertising",
+        "Beverage"
+      ]
+    },
+    {
+      "src": "/admin-uploads/nawon-boba-queen-countryside.jpg",
+      "alt": "NAWON Boba Queen brown sugar bubble tea poster",
+      "width": 1122,
+      "height": 1402,
+      "categories": [
+        "Product Advertising",
+        "Beverage"
+      ]
+    },
     {
       "src": "/projects/nawon/hero.svg",
       "alt": "NAWON basil seed drink hero creative",

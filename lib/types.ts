@@ -39,6 +39,8 @@ export interface ExperienceItem {
   company: string;
   period: string;
   description: string;
+  /** Optional highlight chips shown under the role. */
+  tags?: string[];
 }
 
 export interface Service {
